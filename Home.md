@@ -1,5 +1,3 @@
-## Welcome to the garbage-day wiki!
-
 The City of Kamloops has provided open data access to the municipal garbage pick up schedule for Kamloops. This access will allow the creation of applications and services that could be of value Kamloops citizens.
 
 [Kamloops Innovation](Www.kamlopsinnovation.ca) is facilitating a group of local software developers to build a web application that uses the open data access. All are welcome to participate.
