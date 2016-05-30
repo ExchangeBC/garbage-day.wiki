@@ -15,3 +15,5 @@ The notification will automatically change as the regular garbage pickup day for
 The project will be built on:
 * ?
 * ?
+
+Demonstrating the wiki functionality in github.
